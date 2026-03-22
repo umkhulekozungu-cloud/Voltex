@@ -1,0 +1,419 @@
+<!-- ============ FILE: packages.html ============ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Packages | VOLTEX - Fast Home & Business Internet</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <div>⚡ South Africa's most reliable network services provider</div>
+            <div>
+                <a href="tel:+27111234567">📞 011 123 4567</a> | 
+                <a href="https://wa.me/27111234567" target="_blank">💬 WhatsApp Us</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAV -->
+    <nav class="sticky-nav">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span style="color: var(--dark)">V</span><span>OLTEX</span><i data-lucide="zap"></i>
+            </a>
+            <div class="nav-links">
+                <a href="packages.html" class="text-blue">Home Solutions</a>
+                <a href="services.html">Business Solutions</a>
+                <a href="services.html">IT Support</a>
+                <a href="services.html">Telecoms</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <a href="packages.html" class="btn btn-primary">Get Connected</a>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="gradient-hero" style="min-height: 40vh; text-align: center; color: white;">
+        <div class="container">
+            <h1 style="font-size: var(--fs-6xl);">OUR PACKAGES</h1>
+            <p style="opacity: 0.9; margin-bottom: var(--space-8);">Choose the perfect connection for your needs.</p>
+            
+            <!-- Toggle Switch -->
+            <div style="display: flex; align-items: center; justify-content: center; gap: var(--space-4);">
+                <span style="font-weight: 700;">Home</span>
+                <label class="switch" style="position: relative; display: inline-block; width: 60px; height: 34px;">
+                    <input type="checkbox" id="package-toggle" style="opacity: 0; width: 0; height: 0;">
+                    <span class="slider round" style="position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: var(--white); transition: .4s; border-radius: 34px;"></span>
+                </label>
+                <span style="font-weight: 700;">Business</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOME PACKAGES -->
+    <section id="home-packages" class="bg-white">
+        <div class="container">
+            <div class="grid grid-4">
+                <!-- BASIC -->
+                <div class="card pricing-card">
+                    <span class="badge badge-cyan">Basic</span>
+                    <div class="price">R299<span>/month</span></div>
+                    <div class="badge badge-blue">10Mbps</div>
+                    <ul class="features-list">
+                        <li><i data-lucide="check-circle"></i> Unthrottled Data</li>
+                        <li><i data-lucide="check-circle"></i> 1 Device Optimised</li>
+                        <li><i data-lucide="check-circle"></i> Standard Router</li>
+                        <li><i data-lucide="check-circle"></i> 24/7 Support</li>
+                    </ul>
+                    <button class="btn btn-cyan add-to-cart" data-package="Basic Home" data-price="299">Sign Up Now</button>
+                </div>
+                <!-- STANDARD -->
+                <div class="card pricing-card popular">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <span class="badge badge-blue">Standard</span>
+                    <div class="price">R499<span>/month</span></div>
+                    <div class="badge badge-blue">50Mbps</div>
+                    <ul class="features-list">
+                        <li><i data-lucide="check-circle"></i> Unthrottled Data</li>
+                        <li><i data-lucide="check-circle"></i> 5+ Devices</li>
+                        <li><i data-lucide="check-circle"></i> High-Speed Router</li>
+                        <li><i data-lucide="check-circle"></i> Free Installation</li>
+                    </ul>
+                    <button class="btn btn-primary add-to-cart" data-package="Standard Home" data-price="499">Sign Up Now</button>
+                </div>
+                <!-- PREMIUM -->
+                <div class="card pricing-card">
+                    <span class="badge badge-purple">Premium</span>
+                    <div class="price">R799<span>/month</span></div>
+                    <div class="badge badge-blue">100Mbps</div>
+                    <ul class="features-list">
+                        <li><i data-lucide="check-circle"></i> Unthrottled Data</li>
+                        <li><i data-lucide="check-circle"></i> Unlimited Devices</li>
+                        <li><i data-lucide="check-circle"></i> Mesh WiFi System</li>
+                        <li><i data-lucide="check-circle"></i> Priority Support</li>
+                    </ul>
+                    <button class="btn btn-primary add-to-cart" style="background-color: var(--purple)" data-package="Premium Home" data-price="799">Sign Up Now</button>
+                </div>
+                <!-- ULTIMATE -->
+                <div class="card pricing-card">
+                    <span class="badge badge-blue" style="background: var(--dark); color: white;">Ultimate</span>
+                    <div class="price">R1,199<span>/month</span></div>
+                    <div class="badge badge-blue">200Mbps</div>
+                    <ul class="features-list">
+                        <li><i data-lucide="check-circle"></i> Unthrottled Data</li>
+                        <li><i data-lucide="check-circle"></i> 4K Streaming Ready</li>
+                        <li><i data-lucide="check-circle"></i> Dual Mesh Nodes</li>
+                        <li><i data-lucide="check-circle"></i> Static IP Option</li>
+                    </ul>
+                    <button class="btn btn-primary add-to-cart" style="background-color: var(--dark)" data-package="Ultimate Home" data-price="1199">Sign Up Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BUSINESS PACKAGES (Hidden by default) -->
+    <section id="business-packages" class="bg-white" style="display: none;">
+        <div class="container">
+            <div class="grid grid-4">
+                <!-- STARTER -->
+                <div class="card pricing-card">
+                    <span class="badge badge-purple">Starter</span>
+                    <div class="price">R899<span>/month</span></div>
+                    <div class="badge badge-blue">50Mbps</div>
+                    <ul class="features-list">
+                        <li><i data-lucide="check-circle"></i> Dedicated Line</li>
+                        <li><i data-lucide="check-circle"></i> 99.5% SLA</li>
+                        <li><i data-lucide="check-circle"></i> 1 Static IP</li>
+                        <li><i data-lucide="check-circle"></i> Business Router</li>
+                    </ul>
+                    <button class="btn btn-primary add-to-cart" style="background-color: var(--purple)" data-package="Starter Business" data-price="899">Get a Quote</button>
+                </div>
+                <!-- PROFESSIONAL -->
+                <div class="card pricing-card popular">
+                    <div class="popular-badge">BEST VALUE</div>
+                    <span class="badge badge-blue">Pro</span>
+                    <div class="price">R1,499<span>/month</span></div>
+                    <div class="badge badge-blue">100Mbps</div>
+                    <ul class="features-list">
+                        <li><i data-lucide="check-circle"></i> Dedicated Line</li>
+                        <li><i data-lucide="check-circle"></i> 99.9% SLA</li>
+                        <li><i data-lucide="check-circle"></i> 5 Static IPs</li>
+                        <li><i data-lucide="check-circle"></i> Priority Support</li>
+                    </ul>
+                    <button class="btn btn-primary add-to-cart" data-package="Pro Business" data-price="1499">Get a Quote</button>
+                </div>
+                <!-- ENTERPRISE -->
+                <div class="card pricing-card">
+                    <span class="badge badge-blue" style="background: var(--dark); color: white;">Enterprise</span>
+                    <div class="price">R2,499<span>/month</span></div>
+                    <div class="badge badge-blue">200Mbps</div>
+                    <ul class="features-list">
+                        <li><i data-lucide="check-circle"></i> Dedicated Line</li>
+                        <li><i data-lucide="check-circle"></i> 99.99% SLA</li>
+                        <li><i data-lucide="check-circle"></i> Full IP Block</li>
+                        <li><i data-lucide="check-circle"></i> 24/7 On-site Support</li>
+                    </ul>
+                    <button class="btn btn-primary add-to-cart" style="background-color: var(--dark)" data-package="Enterprise Business" data-price="2499">Get a Quote</button>
+                </div>
+                <!-- CUSTOM -->
+                <div class="card pricing-card">
+                    <span class="badge badge-cyan">Custom</span>
+                    <div class="price">Custom<span>/month</span></div>
+                    <div class="badge badge-blue">Up to 10Gbps</div>
+                    <ul class="features-list">
+                        <li><i data-lucide="check-circle"></i> Tailored Solutions</li>
+                        <li><i data-lucide="check-circle"></i> Multi-site Setup</li>
+                        <li><i data-lucide="check-circle"></i> MPLS / SD-WAN</li>
+                        <li><i data-lucide="check-circle"></i> Dedicated Manager</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-cyan">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPARISON TABLE -->
+    <section class="bg-light">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: var(--space-12);">
+                <h2>FULL FEATURE COMPARISON</h2>
+            </div>
+            <div style="overflow-x: auto;">
+                <table style="width: 100%; border-collapse: collapse; background: white; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md);">
+                    <thead>
+                        <tr style="background: var(--blue); color: white;">
+                            <th style="padding: var(--space-4); text-align: left;">Feature</th>
+                            <th style="padding: var(--space-4);">Basic</th>
+                            <th style="padding: var(--space-4);">Standard</th>
+                            <th style="padding: var(--space-4);">Premium</th>
+                            <th style="padding: var(--space-4);">Ultimate</th>
+                        </tr>
+                    </thead>
+                    <tbody style="font-size: var(--fs-sm);">
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: var(--space-4); font-weight: 700;">Download Speed</td>
+                            <td style="padding: var(--space-4); text-align: center;">10Mbps</td>
+                            <td style="padding: var(--space-4); text-align: center;">50Mbps</td>
+                            <td style="padding: var(--space-4); text-align: center;">100Mbps</td>
+                            <td style="padding: var(--space-4); text-align: center;">200Mbps</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: var(--space-4); font-weight: 700;">Upload Speed</td>
+                            <td style="padding: var(--space-4); text-align: center;">5Mbps</td>
+                            <td style="padding: var(--space-4); text-align: center;">25Mbps</td>
+                            <td style="padding: var(--space-4); text-align: center;">50Mbps</td>
+                            <td style="padding: var(--space-4); text-align: center;">100Mbps</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: var(--space-4); font-weight: 700;">Data Cap</td>
+                            <td style="padding: var(--space-4); text-align: center;">Uncapped</td>
+                            <td style="padding: var(--space-4); text-align: center;">Uncapped</td>
+                            <td style="padding: var(--space-4); text-align: center;">Uncapped</td>
+                            <td style="padding: var(--space-4); text-align: center;">Uncapped</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: var(--space-4); font-weight: 700;">Router Included</td>
+                            <td style="padding: var(--space-4); text-align: center;">✓</td>
+                            <td style="padding: var(--space-4); text-align: center;">✓ (High Speed)</td>
+                            <td style="padding: var(--space-4); text-align: center;">✓ (Mesh)</td>
+                            <td style="padding: var(--space-4); text-align: center;">✓ (Dual Mesh)</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: var(--space-4); font-weight: 700;">Installation Fee</td>
+                            <td style="padding: var(--space-4); text-align: center;">R999</td>
+                            <td style="padding: var(--space-4); text-align: center;">FREE</td>
+                            <td style="padding: var(--space-4); text-align: center;">FREE</td>
+                            <td style="padding: var(--space-4); text-align: center;">FREE</td>
+                        </tr>
+                        <tr style="border-bottom: 1px solid var(--border);">
+                            <td style="padding: var(--space-4); font-weight: 700;">Priority Support</td>
+                            <td style="padding: var(--space-4); text-align: center;">-</td>
+                            <td style="padding: var(--space-4); text-align: center;">✓</td>
+                            <td style="padding: var(--space-4); text-align: center;">✓</td>
+                            <td style="padding: var(--space-4); text-align: center;">✓</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADD-ONS -->
+    <section class="bg-white">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: var(--space-12);">
+                <h2>OPTIONAL EXTRAS</h2>
+            </div>
+            <div class="grid grid-4">
+                <div class="card text-center">
+                    <h4 style="margin-bottom: var(--space-2);">Static IP</h4>
+                    <div class="price" style="font-size: var(--fs-xl);">R99<span>/m</span></div>
+                    <button class="btn btn-outline" style="width: 100%;">Add to Plan</button>
+                </div>
+                <div class="card text-center">
+                    <h4 style="margin-bottom: var(--space-2);">Extra Router</h4>
+                    <div class="price" style="font-size: var(--fs-xl);">R149<span>/m</span></div>
+                    <button class="btn btn-outline" style="width: 100%;">Add to Plan</button>
+                </div>
+                <div class="card text-center">
+                    <h4 style="margin-bottom: var(--space-2);">Priority Support</h4>
+                    <div class="price" style="font-size: var(--fs-xl);">R199<span>/m</span></div>
+                    <button class="btn btn-outline" style="width: 100%;">Add to Plan</button>
+                </div>
+                <div class="card text-center">
+                    <h4 style="margin-bottom: var(--space-2);">CCTV Package</h4>
+                    <div class="price" style="font-size: var(--fs-xl);">R499<span>/m</span></div>
+                    <button class="btn btn-outline" style="width: 100%;">Add to Plan</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section class="bg-light">
+        <div class="container" style="max-width: 800px;">
+            <div class="text-center" style="margin-bottom: var(--space-12);">
+                <h2>FREQUENTLY ASKED QUESTIONS</h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item card" style="margin-bottom: var(--space-4); cursor: pointer;">
+                    <div class="faq-question" style="display: flex; justify-content: space-between; align-items: center; font-weight: 700;">
+                        How long does installation take?
+                        <i data-lucide="chevron-down"></i>
+                    </div>
+                    <div class="faq-answer" style="display: none; margin-top: var(--space-4); opacity: 0.8;">
+                        Standard installation typically takes 3-5 business days from the moment your order is confirmed. Our team will contact you to arrange a suitable time.
+                    </div>
+                </div>
+                <div class="faq-item card" style="margin-bottom: var(--space-4); cursor: pointer;">
+                    <div class="faq-question" style="display: flex; justify-content: space-between; align-items: center; font-weight: 700;">
+                        Are there any hidden costs?
+                        <i data-lucide="chevron-down"></i>
+                    </div>
+                    <div class="faq-answer" style="display: none; margin-top: var(--space-4); opacity: 0.8;">
+                        No. All our prices include VAT and what you see is what you pay. Installation fees are clearly stated upfront.
+                    </div>
+                </div>
+                <div class="faq-item card" style="margin-bottom: var(--space-4); cursor: pointer;">
+                    <div class="faq-question" style="display: flex; justify-content: space-between; align-items: center; font-weight: 700;">
+                        Can I upgrade my package later?
+                        <i data-lucide="chevron-down"></i>
+                    </div>
+                    <div class="faq-answer" style="display: none; margin-top: var(--space-4); opacity: 0.8;">
+                        Absolutely! You can upgrade or downgrade your package at any time via our customer portal or by contacting support.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA BAND -->
+    <section class="gradient-hero" style="color: white; text-align: center;">
+        <div class="container">
+            <h2 style="font-size: var(--fs-4xl);">READY TO GET CONNECTED?</h2>
+            <p style="opacity: 0.9; margin-bottom: var(--space-8);">Join thousands of satisfied South Africans today.</p>
+            <div style="display: flex; justify-content: center; gap: var(--space-4);">
+                <a href="contact.html" class="btn btn-white">Talk to an Expert</a>
+                <a href="packages.html" class="btn btn-outline" style="border-color: white; color: white;">Sign Up Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer style="background-color: var(--dark); color: var(--white); padding: var(--space-20) 0 var(--space-10);">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="margin-bottom: var(--space-4);">
+                        <span style="color: white">V</span><span style="color: var(--blue)">OLTEX</span><i data-lucide="zap"></i>
+                    </a>
+                    <p style="opacity: 0.7; font-size: var(--fs-sm);">Connecting South Africa with speed and reliability.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="packages.html">Home Fibre</a></li>
+                        <li><a href="services.html">Business Fibre</a></li>
+                        <li><a href="services.html">IT Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="cart.js"></script>
+    <script type="module" src="conversion.js"></script>
+    <script>
+        lucide.createIcons();
+
+        // Toggle Home/Business
+        const toggle = document.getElementById('package-toggle');
+        const homeSection = document.getElementById('home-packages');
+        const businessSection = document.getElementById('business-packages');
+
+        toggle.addEventListener('change', () => {
+            if (toggle.checked) {
+                homeSection.style.display = 'none';
+                businessSection.style.display = 'block';
+            } else {
+                homeSection.style.display = 'block';
+                businessSection.style.display = 'none';
+            }
+        });
+
+        // FAQ Accordion
+        document.querySelectorAll('.faq-item').forEach(item => {
+            item.addEventListener('click', () => {
+                const answer = item.querySelector('.faq-answer');
+                const icon = item.querySelector('i');
+                const isOpen = answer.style.display === 'block';
+                
+                // Close all others
+                document.querySelectorAll('.faq-answer').forEach(a => a.style.display = 'none');
+                document.querySelectorAll('.faq-item i').forEach(i => i.style.transform = 'rotate(0deg)');
+
+                if (!isOpen) {
+                    answer.style.display = 'block';
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+    </script>
+
+    <style>
+        /* Switch Styles */
+        .slider:before {
+            position: absolute;
+            content: "";
+            height: 26px;
+            width: 26px;
+            left: 4px;
+            bottom: 4px;
+            background-color: var(--blue);
+            transition: .4s;
+            border-radius: 50%;
+        }
+        input:checked + .slider { background-color: var(--purple); }
+        input:checked + .slider:before { transform: translateX(26px); background-color: white; }
+    </style>
+</body>
+</html>

@@ -1,0 +1,619 @@
+<!-- ============ FILE: index.html ============ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOLTEX | South Africa's Most Reliable Network & Telecoms Provider</title>
+    <meta name="description" content="VOLTEX offers high-speed WiFi, IT support, networking, and telecoms solutions for homes and businesses across South Africa. Stay connected with the best.">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="VOLTEX | Reliable Network & Telecoms South Africa">
+    <meta property="og:description" content="Fast internet. Smart networks. Expert support. Serving homes and businesses nationwide.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://voltex.co.za">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons (Lucide) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "VOLTEX",
+      "url": "https://voltex.co.za",
+      "logo": "https://voltex.co.za/logo.png",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+27-11-123-4567",
+        "contactType": "customer service",
+        "areaServed": "ZA",
+        "availableLanguage": "English"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Connectivity Way",
+        "addressLocality": "Sandton",
+        "addressRegion": "Gauteng",
+        "postalCode": "2196",
+        "addressCountry": "ZA"
+      }
+    }
+    </script>
+</head>
+<body>
+
+    <!-- 1. TOP BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <div>⚡ South Africa's most reliable network services provider</div>
+            <div>
+                <a href="tel:+27111234567">📞 011 123 4567</a> | 
+                <a href="https://wa.me/27111234567" target="_blank">💬 WhatsApp Us</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. STICKY NAV -->
+    <nav class="sticky-nav">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span style="color: var(--dark)">V</span><span>OLTEX</span><i data-lucide="zap"></i>
+            </a>
+            
+            <div class="nav-links">
+                <a href="packages.html">Home Solutions</a>
+                <a href="services.html">Business Solutions</a>
+                <a href="services.html">IT Support</a>
+                <a href="services.html">Telecoms</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <div style="display: flex; align-items: center; gap: var(--space-4);">
+                <i data-lucide="search" style="cursor: pointer;"></i>
+                <a href="packages.html" class="btn btn-primary">Get Connected</a>
+                <i data-lucide="menu" class="mobile-menu-toggle" style="display: none; cursor: pointer;"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 3. HERO -->
+    <section class="hero gradient-hero">
+        <div class="container text-center">
+            <h1 class="animate-fade">STAY CONNECTED. ALWAYS.</h1>
+            <div class="hero-sub animate-fade" style="animation-delay: 0.1s;">Fast internet. Smart networks. Expert support.</div>
+            <p class="hero-copy animate-fade" style="animation-delay: 0.2s;">
+                Serving homes and businesses across South Africa with reliable WiFi, IT support, and telecoms solutions.
+            </p>
+            
+            <div style="display: flex; justify-content: center; gap: var(--space-4); flex-wrap: wrap;" class="animate-fade" style="animation-delay: 0.3s;">
+                <a href="packages.html" class="btn btn-white">VIEW HOME PACKAGES</a>
+                <a href="services.html" class="btn btn-outline" style="border-color: white; color: white;">BUSINESS SOLUTIONS →</a>
+            </div>
+
+            <div class="hero-stats animate-fade" style="animation-delay: 0.4s;">
+                <div class="stat-item">
+                    <h3 class="counter" data-target="10000">0</h3>
+                    <p>Customers Connected</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="99.9">0</h3>
+                    <p>Uptime %</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="24">0</h3>
+                    <p>24/7 Support</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="9">0</h3>
+                    <p>Provinces Covered</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Background Pattern -->
+        <svg style="position: absolute; right: -10%; top: 10%; opacity: 0.1; width: 40%; height: auto;" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#FFFFFF" d="M44.7,-76.4C58.1,-69.2,69.2,-58.1,76.4,-44.7C83.6,-31.3,86.9,-15.7,85.6,-0.7C84.3,14.2,78.5,28.5,70.3,41.2C62.1,53.9,51.6,65.1,38.9,72.4C26.2,79.7,13.1,83.1,-0.8,84.5C-14.7,85.9,-29.4,85.3,-42.1,78C-54.8,70.7,-65.5,56.7,-73.2,41.4C-80.9,26.1,-85.6,9.5,-84.4,-6.9C-83.2,-23.3,-76.1,-39.5,-65.4,-51.6C-54.7,-63.7,-40.4,-71.7,-26.4,-78.2C-12.4,-84.7,1.3,-89.7,14.7,-88.4C28.1,-87.1,41.3,-83.6,44.7,-76.4Z" transform="translate(100 100)" />
+        </svg>
+    </section>
+
+    <!-- 4. SCROLLING MARQUEE -->
+    <div class="marquee">
+        <div class="marquee-content">
+            HIGH-SPEED FIBRE · WIRELESS INTERNET · IT SUPPORT · PHONE SYSTEMS · CCTV · VOIP · NETWORK SETUP · CLOUD SOLUTIONS · 24/7 SUPPORT · 
+            HIGH-SPEED FIBRE · WIRELESS INTERNET · IT SUPPORT · PHONE SYSTEMS · CCTV · VOIP · NETWORK SETUP · CLOUD SOLUTIONS · 24/7 SUPPORT · 
+        </div>
+    </div>
+
+    <!-- 5. HOME PACKAGES -->
+    <section class="bg-white">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: var(--space-12);">
+                <span class="section-label">FOR YOUR HOME</span>
+                <h2>FAST, RELIABLE HOME INTERNET</h2>
+            </div>
+
+            <div class="grid grid-3">
+                <!-- BASIC -->
+                <div class="card pricing-card">
+                    <span class="badge badge-cyan">Basic</span>
+                    <div class="price">R299<span>/month</span></div>
+                    <div class="badge badge-blue">10Mbps</div>
+                    <ul class="features-list">
+                        <li><i data-lucide="check-circle"></i> Unthrottled Data</li>
+                        <li><i data-lucide="check-circle"></i> 1 Device Optimised</li>
+                        <li><i data-lucide="check-circle"></i> Standard Router</li>
+                        <li><i data-lucide="check-circle"></i> No Hidden Fees</li>
+                        <li><i data-lucide="check-circle"></i> 24/7 Support</li>
+                    </ul>
+                    <button class="btn btn-cyan add-to-cart" data-package="Basic Home" data-price="299">Get Started</button>
+                    <p class="text-center text-muted" style="font-size: var(--fs-xs); margin-top: var(--space-4);">No contract · Cancel anytime</p>
+                </div>
+
+                <!-- STANDARD -->
+                <div class="card pricing-card popular">
+                    <div class="popular-badge">MOST POPULAR</div>
+                    <span class="badge badge-blue">Standard</span>
+                    <div class="price">R499<span>/month</span></div>
+                    <div class="badge badge-blue">50Mbps</div>
+                    <ul class="features-list">
+                        <li><i data-lucide="check-circle"></i> Unthrottled Data</li>
+                        <li><i data-lucide="check-circle"></i> 5+ Devices Optimised</li>
+                        <li><i data-lucide="check-circle"></i> High-Speed Router</li>
+                        <li><i data-lucide="check-circle"></i> Free Installation</li>
+                        <li><i data-lucide="check-circle"></i> Priority Support</li>
+                    </ul>
+                    <button class="btn btn-primary add-to-cart" data-package="Standard Home" data-price="499">Get Started</button>
+                    <p class="text-center text-muted" style="font-size: var(--fs-xs); margin-top: var(--space-4);">No contract · Cancel anytime</p>
+                </div>
+
+                <!-- PREMIUM -->
+                <div class="card pricing-card">
+                    <span class="badge badge-purple">Premium</span>
+                    <div class="price">R799<span>/month</span></div>
+                    <div class="badge badge-blue">100Mbps</div>
+                    <ul class="features-list">
+                        <li><i data-lucide="check-circle"></i> Unthrottled Data</li>
+                        <li><i data-lucide="check-circle"></i> Unlimited Devices</li>
+                        <li><i data-lucide="check-circle"></i> Mesh WiFi System</li>
+                        <li><i data-lucide="check-circle"></i> Free Installation</li>
+                        <li><i data-lucide="check-circle"></i> Dedicated Account Manager</li>
+                    </ul>
+                    <button class="btn btn-primary add-to-cart" style="background-color: var(--purple)" data-package="Premium Home" data-price="799">Get Started</button>
+                    <p class="text-center text-muted" style="font-size: var(--fs-xs); margin-top: var(--space-4);">No contract · Cancel anytime</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. BUSINESS SOLUTIONS -->
+    <section class="bg-light">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: var(--space-12);">
+                <span class="section-label" style="color: var(--purple)">FOR YOUR BUSINESS</span>
+                <h2>ENTERPRISE-GRADE CONNECTIVITY</h2>
+            </div>
+
+            <div class="grid grid-4">
+                <div class="card">
+                    <i data-lucide="network" class="text-blue" style="width: 40px; height: 40px; margin-bottom: var(--space-4);"></i>
+                    <h3>Business Fibre</h3>
+                    <ul class="text-muted" style="font-size: var(--fs-sm); margin-bottom: var(--space-4);">
+                        <li>• Dedicated Line</li>
+                        <li>• SLA Guarantee</li>
+                        <li>• Static IP Included</li>
+                    </ul>
+                    <a href="services.html" class="text-blue" style="font-weight: 700;">Learn More →</a>
+                    <button class="btn btn-outline" style="width: 100%; margin-top: var(--space-4);">Get a Quote</button>
+                </div>
+                <div class="card">
+                    <i data-lucide="headphones" class="text-blue" style="width: 40px; height: 40px; margin-bottom: var(--space-4);"></i>
+                    <h3>Managed IT</h3>
+                    <ul class="text-muted" style="font-size: var(--fs-sm); margin-bottom: var(--space-4);">
+                        <li>• 24/7 Helpdesk</li>
+                        <li>• Remote Support</li>
+                        <li>• On-site Visits</li>
+                    </ul>
+                    <a href="services.html" class="text-blue" style="font-weight: 700;">Learn More →</a>
+                    <button class="btn btn-outline" style="width: 100%; margin-top: var(--space-4);">Get a Quote</button>
+                </div>
+                <div class="card">
+                    <i data-lucide="phone-call" class="text-blue" style="width: 40px; height: 40px; margin-bottom: var(--space-4);"></i>
+                    <h3>VoIP Systems</h3>
+                    <ul class="text-muted" style="font-size: var(--fs-sm); margin-bottom: var(--space-4);">
+                        <li>• Cloud PBX</li>
+                        <li>• Call Recording</li>
+                        <li>• Multiple Extensions</li>
+                    </ul>
+                    <a href="services.html" class="text-blue" style="font-weight: 700;">Learn More →</a>
+                    <button class="btn btn-outline" style="width: 100%; margin-top: var(--space-4);">Get a Quote</button>
+                </div>
+                <div class="card">
+                    <i data-lucide="shield-check" class="text-blue" style="width: 40px; height: 40px; margin-bottom: var(--space-4);"></i>
+                    <h3>Infrastructure</h3>
+                    <ul class="text-muted" style="font-size: var(--fs-sm); margin-bottom: var(--space-4);">
+                        <li>• LAN/WAN Setup</li>
+                        <li>• WiFi Installation</li>
+                        <li>• CCTV Security</li>
+                    </ul>
+                    <a href="services.html" class="text-blue" style="font-weight: 700;">Learn More →</a>
+                    <button class="btn btn-outline" style="width: 100%; margin-top: var(--space-4);">Get a Quote</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. WHY VOLTEX -->
+    <section class="bg-white">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: var(--space-12);">
+                <span class="section-label">WHY CHOOSE VOLTEX</span>
+                <h2>THE VOLTEX ADVANTAGE</h2>
+            </div>
+
+            <div class="grid grid-4">
+                <div class="text-center">
+                    <div style="width: 80px; height: 80px; background: var(--cyan-light); border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-6);">
+                        <i data-lucide="zap" class="text-cyan" style="width: 40px; height: 40px;"></i>
+                    </div>
+                    <h3>Lightning Fast</h3>
+                    <p class="text-muted">Experience the true power of high-speed fibre and wireless.</p>
+                </div>
+                <div class="text-center">
+                    <div style="width: 80px; height: 80px; background: var(--blue-light); border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-6);">
+                        <i data-lucide="shield" class="text-blue" style="width: 40px; height: 40px;"></i>
+                    </div>
+                    <h3>Secure & Reliable</h3>
+                    <p class="text-muted">99.9% uptime guarantee with enterprise-grade security.</p>
+                </div>
+                <div class="text-center">
+                    <div style="width: 80px; height: 80px; background: var(--purple-light); border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-6);">
+                        <i data-lucide="users" class="text-purple" style="width: 40px; height: 40px;"></i>
+                    </div>
+                    <h3>Expert Support</h3>
+                    <p class="text-muted">Local technicians ready to help you 24/7, 365 days a year.</p>
+                </div>
+                <div class="text-center">
+                    <div style="width: 80px; height: 80px; background: var(--green-light); border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-6);">
+                        <i data-lucide="banknote" class="text-green" style="width: 40px; height: 40px;"></i>
+                    </div>
+                    <h3>Affordable</h3>
+                    <p class="text-muted">Premium connectivity at prices that won't break the bank.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. HOW IT WORKS -->
+    <section class="bg-light">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: var(--space-12);">
+                <h2>GETTING CONNECTED IS EASY</h2>
+            </div>
+
+            <div class="grid grid-3" style="position: relative;">
+                <div class="text-center">
+                    <div style="width: 60px; height: 60px; background: var(--blue); color: white; border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-4); font-size: var(--fs-xl); font-weight: 800;">1</div>
+                    <h3>Choose Your Package</h3>
+                    <p class="text-muted">Select the home or business solution that fits your needs.</p>
+                    <i data-lucide="mouse-pointer-2" style="margin-top: var(--space-4); color: var(--blue);"></i>
+                </div>
+                <div class="text-center">
+                    <div style="width: 60px; height: 60px; background: var(--blue); color: white; border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-4); font-size: var(--fs-xl); font-weight: 800;">2</div>
+                    <h3>We Install Everything</h3>
+                    <p class="text-muted">Our expert technicians handle the full setup at your premises.</p>
+                    <i data-lucide="wrench" style="margin-top: var(--space-4); color: var(--blue);"></i>
+                </div>
+                <div class="text-center">
+                    <div style="width: 60px; height: 60px; background: var(--blue); color: white; border-radius: var(--radius-full); display: flex; align-items: center; justify-content: center; margin: 0 auto var(--space-4); font-size: var(--fs-xl); font-weight: 800;">3</div>
+                    <h3>Stay Connected</h3>
+                    <p class="text-muted">Enjoy seamless, high-speed internet and expert support.</p>
+                    <i data-lucide="wifi" style="margin-top: var(--space-4); color: var(--blue);"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. LEAD CAPTURE BAND -->
+    <section class="gradient-hero" style="color: white;">
+        <div class="container">
+            <div class="grid grid-2" style="align-items: center;">
+                <div>
+                    <h2 style="font-size: var(--fs-4xl);">NOT SURE WHICH PACKAGE IS RIGHT FOR YOU?</h2>
+                    <p style="opacity: 0.9; margin-bottom: var(--space-6);">Tell us about your needs and our team will recommend the perfect solution.</p>
+                </div>
+                <div class="card" style="color: var(--dark);">
+                    <form id="recommendation-form">
+                        <div class="grid grid-2">
+                            <div class="form-group">
+                                <label class="form-label">Name</label>
+                                <input type="text" class="form-input" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Phone</label>
+                                <input type="tel" class="form-input" placeholder="082 123 4567" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-input" placeholder="email@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">I am a...</label>
+                            <div style="display: flex; gap: var(--space-4);">
+                                <label><input type="radio" name="type" value="home" checked> Home Customer</label>
+                                <label><input type="radio" name="type" value="business"> Business Customer</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">What do you need?</label>
+                            <select class="form-select">
+                                <option>Internet</option>
+                                <option>IT Support</option>
+                                <option>Phone System</option>
+                                <option>Full Package</option>
+                                <option>Not Sure</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">GET A FREE RECOMMENDATION</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. TESTIMONIALS -->
+    <section class="bg-white">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: var(--space-12);">
+                <span class="section-label">WHAT OUR CUSTOMERS SAY</span>
+                <h2>TRUSTED BY THOUSANDS</h2>
+            </div>
+
+            <div class="grid grid-3">
+                <div class="card" style="border-top: 3px solid var(--cyan);">
+                    <div style="color: var(--orange); margin-bottom: var(--space-2);">⭐⭐⭐⭐⭐</div>
+                    <p class="text-muted" style="font-style: italic; margin-bottom: var(--space-4);">"Voltex changed the way I work from home. The speeds are incredible and I've never had a single outage."</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <div style="font-weight: 700;">Sarah Jenkins</div>
+                            <div style="font-size: var(--fs-xs); opacity: 0.7;">Cape Town</div>
+                        </div>
+                        <span class="badge badge-cyan">Home</span>
+                    </div>
+                </div>
+                <div class="card" style="border-top: 3px solid var(--cyan);">
+                    <div style="color: var(--orange); margin-bottom: var(--space-2);">⭐⭐⭐⭐⭐</div>
+                    <p class="text-muted" style="font-style: italic; margin-bottom: var(--space-4);">"Their business fibre is rock solid. The installation was professional and the support team is always available."</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <div style="font-weight: 700;">David Mokoena</div>
+                            <div style="font-size: var(--fs-xs); opacity: 0.7;">Johannesburg</div>
+                        </div>
+                        <span class="badge badge-purple">Business</span>
+                    </div>
+                </div>
+                <div class="card" style="border-top: 3px solid var(--cyan);">
+                    <div style="color: var(--orange); margin-bottom: var(--space-2);">⭐⭐⭐⭐⭐</div>
+                    <p class="text-muted" style="font-style: italic; margin-bottom: var(--space-4);">"Best IT support we've ever had. They fixed our server issues in minutes. Highly recommend for any SME."</p>
+                    <div style="display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <div style="font-weight: 700;">Linda Naidoo</div>
+                            <div style="font-size: var(--fs-xs); opacity: 0.7;">Durban</div>
+                        </div>
+                        <span class="badge badge-purple">Business</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. COVERAGE MAP -->
+    <section class="bg-light">
+        <div class="container text-center">
+            <h2>DO WE COVER YOUR AREA?</h2>
+            <p class="text-muted" style="margin-bottom: var(--space-8);">We currently serve all 9 provinces. Enter your area below to confirm coverage.</p>
+            
+            <div class="map-box" style="margin-bottom: var(--space-8);">
+                [ Interactive Coverage Map Placeholder ]
+            </div>
+
+            <div style="display: flex; justify-content: center; gap: var(--space-2); flex-wrap: wrap; margin-bottom: var(--space-8);">
+                <button class="badge badge-blue" style="border: none; cursor: pointer;">Gauteng</button>
+                <button class="badge badge-blue" style="border: none; cursor: pointer;">Western Cape</button>
+                <button class="badge badge-blue" style="border: none; cursor: pointer;">KwaZulu-Natal</button>
+                <button class="badge badge-blue" style="border: none; cursor: pointer;">Free State</button>
+                <button class="badge badge-blue" style="border: none; cursor: pointer;">Eastern Cape</button>
+                <button class="badge badge-blue" style="border: none; cursor: pointer;">Limpopo</button>
+                <button class="badge badge-blue" style="border: none; cursor: pointer;">Mpumalanga</button>
+                <button class="badge badge-blue" style="border: none; cursor: pointer;">North West</button>
+                <button class="badge badge-blue" style="border: none; cursor: pointer;">Northern Cape</button>
+            </div>
+
+            <div style="max-width: 500px; margin: 0 auto; display: flex; gap: var(--space-2);">
+                <input type="text" class="form-input" placeholder="Enter your address...">
+                <button class="btn btn-primary" style="white-space: nowrap;">CHECK COVERAGE</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 12. BLOG / TIPS -->
+    <section class="bg-white">
+        <div class="container">
+            <div class="text-center" style="margin-bottom: var(--space-12);">
+                <span class="section-label">TECH TIPS & NEWS</span>
+                <h2>STAY INFORMED</h2>
+            </div>
+
+            <div class="grid grid-3">
+                <div class="card">
+                    <div style="width: 100%; aspect-ratio: 16/9; background: var(--light); border-radius: var(--radius-md); margin-bottom: var(--space-4); display: flex; align-items: center; justify-content: center;">
+                        <i data-lucide="image" class="text-blue"></i>
+                    </div>
+                    <span class="badge badge-cyan">WiFi Tips</span>
+                    <h3 style="font-size: var(--fs-lg); margin-top: var(--space-2);">How to Boost Your Home WiFi Signal</h3>
+                    <p class="text-muted" style="font-size: var(--fs-sm); margin-bottom: var(--space-4);">Simple tricks to get the best performance out of your router...</p>
+                    <a href="#" class="text-blue" style="font-weight: 700;">Read More →</a>
+                </div>
+                <div class="card">
+                    <div style="width: 100%; aspect-ratio: 16/9; background: var(--light); border-radius: var(--radius-md); margin-bottom: var(--space-4); display: flex; align-items: center; justify-content: center;">
+                        <i data-lucide="image" class="text-blue"></i>
+                    </div>
+                    <span class="badge badge-purple">Business</span>
+                    <h3 style="font-size: var(--fs-lg); margin-top: var(--space-2);">The Benefits of VoIP for Small Business</h3>
+                    <p class="text-muted" style="font-size: var(--fs-sm); margin-bottom: var(--space-4);">Why switching to cloud-based phones can save you thousands...</p>
+                    <a href="#" class="text-blue" style="font-weight: 700;">Read More →</a>
+                </div>
+                <div class="card">
+                    <div style="width: 100%; aspect-ratio: 16/9; background: var(--light); border-radius: var(--radius-md); margin-bottom: var(--space-4); display: flex; align-items: center; justify-content: center;">
+                        <i data-lucide="image" class="text-blue"></i>
+                    </div>
+                    <span class="badge badge-green">Security</span>
+                    <h3 style="font-size: var(--fs-lg); margin-top: var(--space-2);">5 Cybersecurity Essentials for 2024</h3>
+                    <p class="text-muted" style="font-size: var(--fs-sm); margin-bottom: var(--space-4);">Protect your data from the latest digital threats with these tips...</p>
+                    <a href="#" class="text-blue" style="font-weight: 700;">Read More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. NEWSLETTER + APP -->
+    <section style="padding: 0;">
+        <div class="grid grid-2" style="gap: 0;">
+            <div style="padding: var(--space-20); background: white;">
+                <h2>GET TECH TIPS IN YOUR INBOX</h2>
+                <p class="text-muted" style="margin-bottom: var(--space-6);">Join 5,000+ subscribers and stay ahead of the curve.</p>
+                <div style="display: flex; gap: var(--space-2);">
+                    <input type="email" class="form-input" placeholder="Your email address">
+                    <button class="btn btn-primary">SUBSCRIBE</button>
+                </div>
+                <p style="font-size: var(--fs-xs); margin-top: var(--space-4); opacity: 0.6;">By subscribing, you agree to our POPIA policy.</p>
+            </div>
+            <div style="padding: var(--space-20); background: var(--cyan); color: var(--dark);">
+                <h2>MANAGE YOUR ACCOUNT ONLINE</h2>
+                <p style="margin-bottom: var(--space-6);">View your usage, pay your bill, log support tickets — all in one place.</p>
+                <button class="btn bg-dark">LOGIN TO PORTAL →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14. FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="margin-bottom: var(--space-4);">
+                        <span style="color: white">V</span><span style="color: var(--blue)">OLTEX</span><i data-lucide="zap"></i>
+                    </a>
+                    <p style="opacity: 0.7; font-size: var(--fs-sm);">South Africa's premier network and telecoms provider. Connecting homes and businesses with reliability and speed.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i data-lucide="facebook"></i></a>
+                        <a href="#" class="social-icon"><i data-lucide="twitter"></i></a>
+                        <a href="#" class="social-icon"><i data-lucide="linkedin"></i></a>
+                        <a href="#" class="social-icon"><i data-lucide="instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Home Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="packages.html">Fibre Packages</a></li>
+                        <li><a href="packages.html">Wireless Internet</a></li>
+                        <li><a href="packages.html">Coverage Checker</a></li>
+                        <li><a href="#">Router Shop</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Business</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Business Fibre</a></li>
+                        <li><a href="services.html">IT Support</a></li>
+                        <li><a href="services.html">VoIP Systems</a></li>
+                        <li><a href="services.html">Networking</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Support Tickets</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Billing</a></li>
+                        <li><a href="#">Outage Map</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><span style="opacity: 0.7; font-size: var(--fs-sm);">123 Connectivity Way, Sandton</span></li>
+                        <li><a href="tel:+27111234567">011 123 4567</a></li>
+                        <li><a href="mailto:hello@voltex.co.za">hello@voltex.co.za</a></li>
+                        <li><a href="https://wa.me/27111234567">WhatsApp Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div>© 2024 VOLTEX. All Rights Reserved. VAT Included.</div>
+                <div style="display: flex; gap: var(--space-4);">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">POPIA Notice</a>
+                </div>
+                <div>Powered by Voltex ⚡</div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Elements -->
+    <a href="https://wa.me/27111234567" class="whatsapp-float" target="_blank">
+        <i data-lucide="message-circle"></i>
+    </a>
+    <div class="chat-widget" id="chat-trigger">
+        <i data-lucide="message-square"></i>
+    </div>
+
+    <!-- Scripts -->
+    <script type="module" src="cart.js"></script>
+    <script type="module" src="conversion.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+
+        // Counter Animation
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200;
+
+        const animateCounters = () => {
+            counters.forEach(counter => {
+                const target = +counter.getAttribute('data-target');
+                const count = +counter.innerText;
+                const inc = target / speed;
+
+                if (count < target) {
+                    counter.innerText = Math.ceil(count + inc);
+                    setTimeout(animateCounters, 1);
+                } else {
+                    counter.innerText = target + (target % 1 !== 0 ? '' : '+');
+                }
+            });
+        };
+
+        // Trigger counter animation when in view
+        const observer = new IntersectionObserver((entries) => {
+            if(entries[0].isIntersecting) {
+                animateCounters();
+            }
+        }, { threshold: 0.5 });
+
+        observer.observe(document.querySelector('.hero-stats'));
+    </script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!-- ============ FILE: contact.html ============ -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | VOLTEX - Get in Touch</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <div>⚡ South Africa's most reliable network services provider</div>
+            <div>
+                <a href="tel:+27111234567">📞 011 123 4567</a> | 
+                <a href="https://wa.me/27111234567" target="_blank">💬 WhatsApp Us</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAV -->
+    <nav class="sticky-nav">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span style="color: var(--dark)">V</span><span>OLTEX</span><i data-lucide="zap"></i>
+            </a>
+            <div class="nav-links">
+                <a href="packages.html">Home Solutions</a>
+                <a href="services.html">Business Solutions</a>
+                <a href="services.html">IT Support</a>
+                <a href="services.html">Telecoms</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="text-blue">Contact</a>
+            </div>
+            <a href="packages.html" class="btn btn-primary">Get Connected</a>
+        </div>
+    </nav>
+
+    <!-- PAGE HERO -->
+    <section class="gradient-hero" style="min-height: 40vh; text-align: center; color: white;">
+        <div class="container">
+            <h1 style="font-size: var(--fs-6xl);">CONTACT US</h1>
+            <p style="opacity: 0.9; margin-bottom: var(--space-8);">We're here to help you stay connected. Reach out to our team today.</p>
+        </div>
+    </section>
+
+    <!-- CONTACT CONTENT -->
+    <section class="bg-white">
+        <div class="container">
+            <div class="grid grid-2">
+                <!-- Contact Form -->
+                <div class="card">
+                    <h2 style="margin-bottom: var(--space-6);">SEND US A MESSAGE</h2>
+                    <form id="contact-form">
+                        <div class="grid grid-2">
+                            <div class="form-group">
+                                <label class="form-label">Name</label>
+                                <input type="text" class="form-input" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Phone</label>
+                                <input type="tel" class="form-input" placeholder="082 123 4567" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-input" placeholder="email@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">I am a...</label>
+                            <div style="display: flex; gap: var(--space-4);">
+                                <label><input type="radio" name="customer-type" value="home" checked> Home Customer</label>
+                                <label><input type="radio" name="customer-type" value="business"> Business Customer</label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Subject</label>
+                            <select class="form-select">
+                                <option>General Enquiry</option>
+                                <option>New Connection</option>
+                                <option>Technical Support</option>
+                                <option>Billing & Accounts</option>
+                                <option>Business Quote</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Message</label>
+                            <textarea class="form-textarea" rows="5" placeholder="How can we help you?" required></textarea>
+                        </div>
+                        <div class="form-group" style="display: flex; gap: var(--space-2); align-items: flex-start;">
+                            <input type="checkbox" id="popia" required style="margin-top: 4px;">
+                            <label for="popia" style="font-size: var(--fs-xs); opacity: 0.8;">I agree to the processing of my personal information in accordance with the POPIA Act.</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">SEND MESSAGE</button>
+                    </form>
+                </div>
+
+                <!-- Contact Details -->
+                <div>
+                    <div class="card" style="margin-bottom: var(--space-6);">
+                        <h3 style="margin-bottom: var(--space-4);">CONTACT DETAILS</h3>
+                        <ul class="footer-links" style="color: var(--dark);">
+                            <li style="display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4);">
+                                <i data-lucide="map-pin" class="text-blue"></i>
+                                <span>123 Connectivity Way, Sandton, Johannesburg, 2196</span>
+                            </li>
+                            <li style="display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4);">
+                                <i data-lucide="phone" class="text-blue"></i>
+                                <span>011 123 4567</span>
+                            </li>
+                            <li style="display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4);">
+                                <i data-lucide="mail" class="text-blue"></i>
+                                <span>hello@voltex.co.za</span>
+                            </li>
+                            <li style="display: flex; align-items: center; gap: var(--space-3); margin-bottom: var(--space-4);">
+                                <i data-lucide="clock" class="text-blue"></i>
+                                <span>Mon - Fri: 08:00 - 17:00 | Sat: 09:00 - 13:00</span>
+                            </li>
+                        </ul>
+                        <a href="https://wa.me/27111234567" target="_blank" class="btn btn-cyan" style="width: 100%; margin-top: var(--space-4);">
+                            <i data-lucide="message-circle"></i> WhatsApp Us Now
+                        </a>
+                    </div>
+
+                    <div class="map-box">
+                        [ Google Maps Placeholder ]
+                    </div>
+
+                    <div style="margin-top: var(--space-6); padding: var(--space-4); background: var(--blue-light); border-radius: var(--radius-md); border: 1px solid var(--blue);">
+                        <p style="font-size: var(--fs-sm); font-weight: 700; color: var(--blue);">Existing customer?</p>
+                        <p style="font-size: var(--fs-xs); opacity: 0.8;">Log a support ticket via our customer portal for faster response times.</p>
+                        <a href="#" class="text-blue" style="font-weight: 700; font-size: var(--fs-sm); display: block; margin-top: var(--space-2);">Login to Portal →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT METHOD CARDS -->
+    <section class="bg-light">
+        <div class="container">
+            <div class="grid grid-3">
+                <div class="card text-center">
+                    <i data-lucide="phone" class="text-blue" style="width: 48px; height: 48px; margin: 0 auto var(--space-4);"></i>
+                    <h3>Call Us</h3>
+                    <p class="text-muted">Speak to a friendly expert today.</p>
+                    <a href="tel:+27111234567" style="font-weight: 800; font-size: var(--fs-xl); color: var(--blue);">011 123 4567</a>
+                </div>
+                <div class="card text-center">
+                    <i data-lucide="message-circle" class="text-green" style="width: 48px; height: 48px; margin: 0 auto var(--space-4);"></i>
+                    <h3>WhatsApp Us</h3>
+                    <p class="text-muted">Quick answers on the go.</p>
+                    <a href="https://wa.me/27111234567" style="font-weight: 800; font-size: var(--fs-xl); color: var(--green);">011 123 4567</a>
+                </div>
+                <div class="card text-center">
+                    <i data-lucide="mail" class="text-cyan" style="width: 48px; height: 48px; margin: 0 auto var(--space-4);"></i>
+                    <h3>Email Us</h3>
+                    <p class="text-muted">Send us your detailed enquiry.</p>
+                    <a href="mailto:hello@voltex.co.za" style="font-weight: 800; font-size: var(--fs-xl); color: var(--cyan);">hello@voltex.co.za</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo" style="margin-bottom: var(--space-4);">
+                        <span style="color: white">V</span><span style="color: var(--blue)">OLTEX</span><i data-lucide="zap"></i>
+                    </a>
+                    <p style="opacity: 0.7; font-size: var(--fs-sm);">Connecting South Africa with speed and reliability.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="packages.html">Home Fibre</a></li>
+                        <li><a href="services.html">Business Fibre</a></li>
+                        <li><a href="services.html">IT Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="cart.js"></script>
+    <script type="module" src="conversion.js"></script>
+    <script>lucide.createIcons();</script>
+</body>
+</html>
